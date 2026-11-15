@@ -1,3 +1,4 @@
+
 # desktops
 lols
 
@@ -25,3 +26,4 @@ lols
 ![2025-06-20T19:20:18,067170651-03:00](https://github.com/user-attachments/assets/0649cc2f-5db0-4359-a769-c4e00f3fbfd2)
 ![2025-06-20T19:20:30,363400128-03:00](https://github.com/user-attachments/assets/48dc4a50-c591-47ba-9dec-010fbf65a2ed)
 ![2025-06-20T19:20:35,667986738-03:00](https://github.com/user-attachments/assets/54680ad1-144e-4cee-826f-e1e0353a9373)
+<img width="1920" height="1080" alt="Captura de Tela 2026-11-15 às 12 59 07" src="https://github.com/user-attachments/assets/fa52ebd7-4e9c-4674-a338-065e626fd28f" />
